@@ -1,0 +1,45 @@
+# Local research artifacts
+/archive/
+/data/
+/dataset*/
+/checkpoints/
+/weights/
+/models/
+/outputs/
+/results/
+/cache/
+/tmp/
+*.vrs
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.ply
+*.pcd
+*.tar.gz
+*.zip
+
+# Local credentials and configuration
+.env
+.env.*
+*.pem
+*.key
+.netrc
+credentials*
+secrets*
+
+# Python, notebooks, and OS metadata
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.DS_Store
